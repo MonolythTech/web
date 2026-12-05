@@ -21,13 +21,17 @@ legal and compliance guidance in the internal record before they reach `main`.
 
 | Path | What |
 |---|---|
-| `index.html` | the page — structure and all copy |
-| `styles.css` | visual system, responsive layout, animations |
-| `script.js` | mobile nav toggle, reveal-on-scroll, footer year |
-| `CNAME` | the custom domain — **do not delete**, removing it drops monolythtech.com |
-| `assets/` | emblem, hero still, social preview image |
+| `index.html` | the page: structure, all copy, search metadata and structured data |
+| `styles.css` | visual system and responsive layout |
+| `script.js` | the generated graphics (hero spectrum, terrain behind Work, drone flights behind Contact), footer clock |
+| `404.html` | the not-found page GitHub Pages serves for a bad URL |
+| `llms.txt` | plain-text summary of the company for AI assistants; keep it in step with the page copy |
+| `CNAME` | the custom domain. **Do not delete**: removing it drops monolythtech.com |
+| `assets/` | emblem (full size and a 192 px copy for the nav), social preview image |
 | `favicon.*`, `apple-touch-icon.png`, `android-chrome-*.png`, `site.webmanifest` | icon set and PWA metadata |
-| `robots.txt`, `sitemap.xml` | crawl policy and sitemap |
+| `robots.txt`, `sitemap.xml` | crawl policy (search engines and AI crawlers allowed) and sitemap |
+
+The page names no products and carries no specifications or photographs. That is deliberate.
 
 ## Working on it
 

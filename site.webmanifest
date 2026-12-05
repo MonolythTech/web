@@ -1,12 +1,12 @@
 {
   "name": "Monolyth Technologies",
   "short_name": "Monolyth",
-  "description": "Scalable UAS and modern warfare tools.",
+  "description": "Drone and counter-drone systems. U.S. owned, San Diego, California.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#030303",
-  "theme_color": "#030303",
+  "background_color": "#050505",
+  "theme_color": "#050505",
   "icons": [
     {
       "src": "android-chrome-192x192.png",

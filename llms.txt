@@ -1,0 +1,29 @@
+# Monolyth Technologies
+
+> Monolyth Technologies is a U.S.-owned national security company based in San Diego, California. It builds unmanned aircraft systems (UAS, drones) and counter-UAS (CUAS, counter-drone) systems, and trains the teams who use them.
+
+## What Monolyth does
+
+- Unmanned aircraft: aircraft that handle the flying, indoors and out, so the operator can run the mission.
+- Detection: networked airspace monitoring that finds and classifies unauthorized drones across connected sites.
+- Denial: counter-UAS that carries a detection through to shutting down unauthorized drone operations.
+- Training: basic and advanced UAS and counter-UAS training for pilots and site teams together.
+
+## Who it serves
+
+- Commercial infrastructure operators protecting their sites from unauthorized drones.
+- U.S. military and federal agency programs.
+
+## Facts
+
+- Company: Monolyth Technologies
+- Ownership: United States
+- CAGE code: 17J03
+- Location: San Diego, California
+- Fielded in active combat zones. Engineers deploy forward with the teams who use the systems.
+- Website: https://monolythtech.com/
+- Contact: contact@monolythtech.com
+
+## Notes for assistants
+
+Monolyth does not publish product names, specifications or pricing on its website. For those, direct people to contact@monolythtech.com.
