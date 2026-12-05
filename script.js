@@ -388,7 +388,10 @@
         const gap = 14, top = 30, amp = 110;
         const rows = Math.max(12, Math.ceil((S.h - top) / gap) + 2);
         const n = Math.round(Math.min(320, Math.max(90, S.w / 6)));
-        const span = S.w / 230;                      // same terrain scale at any width
+        const narrow = S.w < 820;
+        // Same terrain scale at any width, but a phone still gets a few hills across it.
+        const span = Math.max(S.w / 230, 3.4);
+        const lift = narrow ? 1.9 : 1;               // phones need the lines brighter to read at all
         const shift = z % 1;
         for (let r = 0; r < rows; r++) {
           const row = r + shift;                     // rows slide toward the viewer
@@ -402,7 +405,7 @@
             const yy = y - land(f * span, k * 0.42) * amp * (0.45 + near * 0.55);
             if (i) ctx.lineTo(x, yy); else ctx.moveTo(x, yy);
           }
-          ctx.strokeStyle = `rgba(${BONE}, ${(0.045 + near * 0.085) * edge})`;
+          ctx.strokeStyle = `rgba(${BONE}, ${(0.045 + near * 0.085) * edge * lift})`;
           ctx.stroke();
           ctx.lineTo(x1, y + 40); ctx.lineTo(x0, y + 40); ctx.closePath();
           ctx.fillStyle = "#050505"; ctx.fill();     // nearer ridges hide the ones behind
@@ -432,7 +435,7 @@
     w = r.width; h = r.height;
     c.width = Math.round(w * dpr); c.height = Math.round(h * dpr);
     // A few flights, each a tight group, rather than a scatter.
-    const flights = w < 620 ? 2 : 4;
+    const flights = w < 620 ? 3 : 4;
     boids = [];
     for (let f = 0; f < flights; f++) {
       const fx = Math.random() * w, fy = h * (0.12 + (0.76 * (f + Math.random() * 0.6)) / flights);

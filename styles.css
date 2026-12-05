@@ -536,7 +536,6 @@ h3 {
     background: linear-gradient(180deg, rgba(5, 5, 5, 0.9) 0%, rgba(5, 5, 5, 0.7) 55%, rgba(5, 5, 5, 0) 85%);
   }
   .hero { --trace-h: 84px; }
-  .bg { opacity: 0.6; }
   .scope-axis li:nth-child(even) { display: none; }
   .scope-cursor { top: auto; height: calc(var(--trace-h) + 2.2rem); }
   .hero-inner { padding-bottom: 9.5rem; }
