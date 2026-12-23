@@ -2,30 +2,45 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="refresh" content="0;url=https://monolyth-first-day-3d.pottedcockatoo64.chatgpt.site/">
   <meta name="theme-color" content="#11191e">
-  <title>Workshop | Monolyth</title>
-  <style>
-    :root { color-scheme: dark; }
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 28px; background: #11191e; color: #edf1e8; font: 16px/1.6 system-ui, sans-serif; }
-    main { width: min(100%, 440px); }
-    .brand { color: #b9dba5; font-size: 14px; font-weight: 700; letter-spacing: .2em; }
-    h1 { font-size: 34px; line-height: 1.15; letter-spacing: -.03em; }
-    p { color: #b8c8cb; }
-    a { display: inline-block; margin-top: 12px; padding: 12px 20px; border-radius: 6px; background: #b9dba5; color: #17251b; font-weight: 650; text-decoration: none; }
-    a:focus-visible { outline: 3px solid #efb467; outline-offset: 5px; }
-  </style>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src https://monolyth-first-day-3d.pottedcockatoo64.chatgpt.site; media-src blob: data:; object-src 'none'; form-action 'self'">
+  <title>The Workshop | Monolyth</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2311191e'/%3E%3Cpath d='M10 50V14h11l11 17 11-17h11v36H42V32L32 47 22 32v18z' fill='%23b9dba5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./login.css" data-entry-style>
+  <script type="module" src="./loader.js"></script>
 </head>
-<body>
-  <main>
-    <div class="brand">MONOLYTH</div>
-    <h1>Opening the workshop.</h1>
-    <p>You are being redirected to the password-protected game. If it does not open automatically, use the button below.</p>
-    <a href="https://monolyth-first-day-3d.pottedcockatoo64.chatgpt.site/" rel="noreferrer">Continue to workshop</a>
+<body class="workshop-entry">
+  <div class="entry-grid" aria-hidden="true"></div>
+  <header class="entry-header">
+    <a class="entry-brand" href="/" aria-label="Monolyth home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27V5h7l7 11 7-11h7v22h-7V16l-7 10-7-10v11z" fill="currentColor"/></svg><span>MONOLYTH</span></a>
+    <span class="entry-access"><i aria-hidden="true"></i> PRIVATE WORKSHOP</span>
+  </header>
+  <main class="entry-main">
+    <section class="entry-intro" aria-labelledby="entry-title">
+      <div class="entry-eyebrow"><span>01</span> YOUR FIRST DAY STARTS HERE</div>
+      <h1 id="entry-title">Step inside.<br><em>Find your way.</em></h1>
+      <p>A place to explore, a few things to figure out,<br class="wide-only"> and room to show how you think.</p>
+      <div class="entry-features" aria-label="Workshop experience"><span>Walk the space</span><span>Meet the team</span><span>Make things work</span></div>
+      <div class="entry-drawing" aria-hidden="true"><span class="drawing-room room-one"></span><span class="drawing-room room-two"></span><span class="drawing-room room-three"></span><span class="drawing-desk desk-one"></span><span class="drawing-desk desk-two"></span><span class="drawing-desk desk-three"></span><span class="drawing-route"></span><span class="drawing-person"></span><span class="drawing-caption">MONOLYTH / THE WORKSHOP</span><span class="drawing-north">N ↑</span></div>
+    </section>
+    <section class="entry-card" aria-labelledby="access-title">
+      <div class="entry-card-top"><span class="entry-card-number">ACCESS / 01</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v3"/></svg></div>
+      <h2 id="access-title">Welcome to<br>the workshop.</h2>
+      <p class="entry-card-copy">Enter the password shared with you to open the 3D space.</p>
+      <form id="entry-form" method="post" action="/workshop/" autocomplete="off">
+        <label for="workshop-password">Workshop password</label>
+        <div class="entry-password-row"><input id="workshop-password" name="password" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false" required maxlength="512" placeholder="Your access password" disabled><button id="show-password" type="button" aria-label="Show password" aria-pressed="false" disabled>Show</button></div>
+        <button id="unlock-button" class="entry-unlock" type="submit" disabled><span class="entry-spinner" aria-hidden="true"></span><span id="unlock-label">Unlock workshop</span><span class="entry-arrow" aria-hidden="true">↗</span></button>
+      </form>
+      <div id="entry-status" class="entry-status" role="status" aria-live="polite" aria-atomic="true"></div>
+      <button id="reload-button" class="entry-reload" type="button" hidden>Reload workshop</button>
+      <noscript><p class="entry-noscript">JavaScript is needed to open the 3D workshop. Enable it in your browser, then reload this page.</p></noscript>
+      <div class="entry-card-foot"><span class="entry-foot-dot" aria-hidden="true"></span><span>Private access. Explore at your own pace.</span></div>
+    </section>
   </main>
+  <footer class="entry-footer"><span>MONOLYTH / THE WORKSHOP</span><span>Best experienced on a laptop or desktop.</span></footer>
 </body>
 </html>
